@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "carpet-autocraftingtable",
+  "version": "${version}",
+
+  "name": "Carpet-AutoCraftingTable",
+  "description": "Auto-Crafting Table mod for carpet-mod, originally by Skyrising",
+  "authors": [
+    "Skyrising",
+    "Gnembon"
+  ],
+  "contact": {
+    "homepage": "https://github.com/gnembon/carpet-autoCraftingTable",
+    "sources": "https://github.com/gnembon/carpet-autoCraftingTable",
+    "issues": "https://github.com/gnembon/carpet-autoCraftingTable"
+  },
+
+  "license": "GNU LGPL V3",
+  "icon": "assets/carpet-autocraftingtable/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "carpet_autocraftingtable.AutoCraftingTable"
+    ]
+  },
+  "mixins": [
+    "carpet-autocraftingtable.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "${minecraft}",
+    "fabricloader": ">=${loader}",
+    "java": ">=25",
+    "carpet": ">=${carpet}"
+  },
+  "custom": {
+    "modmenu": {
+       "parent": "carpet"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "carpet-autocraftingtable-test",
+  "version": "1.0.0",
+  "entrypoints": {
+    "fabric-gametest": ["carpet_autocraftingtable.CraftingTableTest"]
+  },
+  "depends": { "carpet-autocraftingtable": "*" }
+}

@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "carpet_autocraftingtable.mixins",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "CraftingTableBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
